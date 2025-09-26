@@ -1,0 +1,18 @@
+
+.grid{
+display: flex;
+flex-wrap: wrap; /*allow content to wrap to newline*/
+width: 100vw; /*full viewport width*/
+}
+
+.cell {
+  flex:1 0 calc(100%/16) ; /*16 cells per row, 100% Flex basis*/
+  aspect-ratio: 1 / 1; /*Keeps cells square*/
+  border:1px solid gray;
+  box-sizing: border-box; /*width and height include padding and borders -> prevent overflow*/
+  min-width: 30px;
+  min-height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
