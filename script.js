@@ -13,3 +13,31 @@ function defaultGrid(){
 }
 
 defaultGrid();
+
+const rainbowColors = [
+"#e73838ff",
+"#FFA500",
+"#FFF000",
+"#804900ff",
+"#c25812ff",
+"#c05237ff",
+"#fcf487ff"
+];
+
+function applyHover(event)
+{
+ const cell = event.target;
+ const randomColor = rainbowColors[Math.floor(Math.random() * rainbowColors.length)];
+ cell.style.backgroundColor = randomColor; //set random color
+}
+
+//hover effect
+const colorChange = document.querySelectorAll(".cell");
+
+colorChange.forEach( (cell) => { 
+    cell.addEventListener("mouseenter",applyHover);
+    // cell.addEventListener("mouseleave", () => {
+    // cell.style.backgroundColor = ''; //reset to default
+    // });
+
+ } );
