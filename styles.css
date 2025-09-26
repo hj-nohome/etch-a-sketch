@@ -1,18 +1,51 @@
+* {
+    background-color: antiquewhite;
+    font-family: Roboto, monospace, courier;
+    color: #2a2b2c;
+}
 
-.grid{
-display: flex;
-flex-wrap: wrap; /*allow content to wrap to newline*/
-width: 100vw; /*full viewport width*/
+body {
+    max-height: 100vh;
+    width: 100vw;
+    overflow-x: hidden; /*remove horizontal scrollbar*/
+}
+
+div.grid {
+    --cells-per-row: 0; /*custom parameter, default value*/
+    border: 3px solid gray;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    /*allow content to wrap to newline*/
+    max-width: 70%;
+    height: 90vh;
 }
 
 .cell {
-  flex:1 0 calc(100%/16) ; /*16 cells per row, 100% Flex basis*/
-  aspect-ratio: 1 / 1; /*Keeps cells square*/
-  border:1px solid gray;
-  box-sizing: border-box; /*width and height include padding and borders -> prevent overflow*/
-  min-width: 30px;
-  min-height: 30px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    background-color: white;
+    flex: 1 0 calc(100%/ var(--cells-per-row));
+    /*pass value of cells per row, 100% Flex basis*/
+    aspect-ratio: 1 / 1;
+    /*Keeps cells square*/
+    box-sizing: border-box;
+    /*width and height include padding and borders -> prevent overflow*/
+    min-width: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.button {
+    background-color: white;
+    margin: 10px 5px;
+    border-radius: 5px;
+    font-size: 22px;
+}
+
+div.buttonBox {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
