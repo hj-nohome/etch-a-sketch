@@ -1,4 +1,4 @@
 # etch-a-sketch
-repo for javascript sketch website
+using javascript to make a sketch website
 
-it's a simple project to create interactive elements for a page
+it's a simple project to create interactive elements for a webpage
